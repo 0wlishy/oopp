@@ -10,4 +10,4 @@ Download the mass spectral libraries and a special MZmine version for advanced s
 Feel free to contact 00000000000.de,000000000.de, or 0000000000.de .
 
 
-Data and methods in the github.com/oopp repository by Corinna Brungs and Robin Schmid et al. are licensed under CC BY 4.0
+Data and methods in the github.com/oopp repository by Corinna Brungs and Robin Schmid et al. are licensed under CC BY 4.0 说是如果提供下载就要把这个许可也上传上来
