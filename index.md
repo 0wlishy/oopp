@@ -1,4 +1,4 @@
-# oopp with Mass Spectrometry
+# oopp with Mass Spectrometry 先去github里把文件下载下来，自己新建个项目，直接上传文件。在里面直接修改就可以。不过上传文件要研究下，这个链接文件到底在哪里上传生成。
 ## Mass Spectral Library Matching
 ### 你好
 Download the mass spectral libraries and a special MZmine version for advanced spectral library matching and support for imaging mass spectrometry data import (imzML support). 
